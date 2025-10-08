@@ -128,9 +128,9 @@ class Character extends Sprite {
 const SamuraiMack = new Character
 ({ 
     imageSrc: './src/samuraiMack/Idle.png',
-    position: { x: 0, y: 25 },
+    position: { x: -100, y: 170 },
     framesTotalCount: 8,
-    scale: 4,
+    scale: 4.5,
     collectionOfSprites: {
 
         'idle': {
@@ -159,9 +159,9 @@ const SamuraiMack = new Character
 const SamuraiKenji = new Character
 ({ 
     imageSrc: './src/kenji/Idle.png',
-    position: { x: 300, y: 0 },
+    position: { x: 500, y: 140 },
     framesTotalCount: 4,
-    scale: 4,
+    scale: 4.5,
     collectionOfSprites: {
 
         'idle': {
@@ -191,9 +191,9 @@ const SamuraiKenji = new Character
 const background = new Sprite
 ({
     imageSrc: './src/background.png',
-    position: { x: 0, y: 0 },
+    position: { x: 0, y: -100 },
     framesTotalCount: 1,
-    scale: 1.5
+    scale: 1.7
 });
 
 

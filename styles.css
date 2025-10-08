@@ -17,13 +17,21 @@ body {
 
     padding             : 0; 
     margin              : 0;
+    display             : flex;
+    justify-content     : center;
+    align-items         : center;
+
 }
 
 #game-wrapper {
 
     width               : 1280px;
-    height              : 1000px;
-    background: blue;
+    height              : 1050px;
+    background          : rgb(37, 22, 19);
+    border              : 5px solid black;
+
+    
+
 }
 
 #gameCanvas {
@@ -34,27 +42,40 @@ body {
 
 #action-bar {
 
-    width               : 100vw;
-    height              : 100px;
+    width               : 100%;
+    height              : 120px;
     display             : flex;
     justify-content     : center;
     align-items         : center;
-    position            : absolute;
     bottom              : 0;
 }
 
 .action {
 
-    width               : 100px;
-    height              : 100px;
+    width               : 120px;
+    height              : 120px;
     margin              : 0 50px 0 0;
     bottom              : 0;
+    font-family         : 'Jersey';
+    font-size           : 30px;
+    border              : 5px solid black;
+    background          : rgb(136, 132, 138);
+    color               : white;
+
+}
+
+.action:hover {
+
+    background          : white;
+    color               : black;
+    transition          : 0.15s ease-in-out;
+    border-radius       : 10%;
 }
 
 .name-tag {
 
     font-family         : 'Jersey';
-    font-size           : 20px;
+    font-size           : 25px;
     padding             : 10px;
     color               : white;
 }
@@ -63,23 +84,36 @@ body {
 
     width               : 100%;
     height              : 150px;
-    background-color    : red;
 
     display             : flex;
     align-items         : center;
     justify-content     : space-around;
-    position            : absolute;
-    top                 : 0;
 }
+
 
 
 
 .lifebar-content {
 
     width               : 275px;
+    height              : 142px;
+    background          : black;
+    border              : 1px solid white;
+}
+
+.result-render {
+
+    width               : 100%;
     height              : 75px;
-    background          : blue;
-    display             : flex;
+    background          : black;
+}
+
+#roundResultCanv {
+
+    width: 300px;
+    height: 75px;
+    background: none;
+    border: 1px solid white;
 }
 
 .lifebar-content:nth-child(2) {
@@ -96,9 +130,9 @@ body {
 
 .lifebar-wrapper {
 
-    width               : 200px;
+    width               : 100%;
     height              : 40px;
-    background          : yellow;
+    background          : rgb(120, 43, 5);
     
     display             : flex;
     align-items         : center;
@@ -110,7 +144,8 @@ body {
 
     width               : 100%;
     height              : 50%;
-    background          : black;
+    background          : linear-gradient(rgb(255, 96, 68), rgb(143, 12, 12));
+    border              : 1px solid white;
     margin              : 10px;
 
 }

@@ -10,43 +10,26 @@
 <body>
     
     <section id="game-wrapper">
-        <!-- GAME CANVAS -->
-        <canvas id="gameCanvas"></canvas>
-
-        <!-- ACTIONS FOR ROCK, PAPER, SCISSORS-->
-        <div id="action-bar">
-            <button class="action" id="rock">R</button>
-            <button class="action" id="paper">P</button>
-            <button class="action" id="scissors">S</button>
-        </div>
-
 
         <section id="lifebar-section">
 
             <!-- PLAYER LIFEBAR -->
             <div class="lifebar-content" id="active_player-lifebar-content">
-                
-                <div class="profile" id="active_player-profile">
-                <!-- <canvas id="player_profilePicture"></canvas> -->
-                </div>
 
                 <div class="lifebar-wrapper-content">
-
                     <span class="name-tag">SAMURAI MACK</span>
                     <div class="lifebar-wrapper">
                         <div class="lifebar" id="active_player-lifebar"></div>
                     </div>
                 </div>
+                <canvas class="result-render" id="result-render-player"></canvas>
 
             </div>
 
+            <canvas id="roundResultCanv"></canvas>
 
             <!-- COMPUTER LIFEBAR -->
             <div class="lifebar-content" id="computer-lifebar-content">
-                
-                <div class="profile" id="computer-profile">
-                <!-- <canvas id="player_profilePicture"></canvas> -->
-                </div>
 
                 <div class="lifebar-wrapper-content">
                     <span class="name-tag">SAMURAI KENJI</span>
@@ -54,9 +37,24 @@
                         <div class="lifebar" id="computer-lifebar"></div>
                     </div>
                 </div>
+
+
+                <canvas class="result-render" id="result-render-computer"></canvas>
+
             </div>
 
         </section>
+
+        <!-- GAME CANVAS -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- ACTIONS FOR ROCK, PAPER, SCISSORS-->
+        <div id="action-bar">
+            <button class="action" id="rock">ROCK</button>
+            <button class="action" id="paper">PAPER</button>
+            <button class="action" id="scissors">SCISSORS</button>
+        </div>
+
     </section>
 
     <script type="module" src="js/main.js"></script>
